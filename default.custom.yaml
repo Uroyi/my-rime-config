@@ -1,0 +1,13 @@
+# encoding: utf-8
+
+
+patch:
+  # 更换输入法
+  schema_list:
+    - schema: "double_pinyin_flypy"
+    - schema: "japanese"
+  # 其他
+  switcher/caption: "[方案选择]"
+  switcher/hotkeys: [F4]
+  switcher/cycle: true
+  menu/page_size: 9

@@ -1,4 +1,6 @@
 build/
 *.userdb/
-opencc/
 sync/
+installation.yaml
+user.yaml
+weasel.custom.yaml

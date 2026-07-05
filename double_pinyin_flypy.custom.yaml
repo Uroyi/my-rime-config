@@ -1,0 +1,23 @@
+# 双拼的个人定义设置
+
+patch:
+  switches/@0/reset: 0
+  switches/@2/reset: 1
+  punctuator:
+    import_preset: default
+    half_shape:
+      "/" : "/"
+      "<" : "《"
+      ">" : "》"
+      "[" : "「"
+      "]" : "」"
+      "{" : "『"
+      "}" : "』"
+      "`" : "·"
+      "$" : "$"
+      "%" : "%"
+      "^" : "……"
+      "*" : "*"
+      "\\" : "、"
+      "|" : "|"
+  reverse_lookup: {}
