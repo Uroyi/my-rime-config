@@ -1,0 +1,4 @@
+build/
+*.userdb/
+opencc/
+sync/
